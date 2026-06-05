@@ -1,0 +1,14 @@
+{
+  "name": "liu/ticket_analyzer",
+  "authors": [
+    {
+      "name": "Liu"
+    }
+  ],
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+    "global": [
+        {
+            "listingCount": "397",
+            "ticketCount": "1132",
+            "productionId": "5080436",
+            "productionName": "Canada vs Bosnia-Herzegovina - World Cup - Match 3 (Group B)",
+            "venueId": "4906",
+            "atp": "1145.54",
+            "lp": "580.45",
+            "hp": "17715.00",
+            "mp": "998.00",
+            "priceLocalized": false,
+            "isPriceLocalized": false,
+            "localPrices": {
+                "atp": 983.58,
+                "lp": 498.39,
+                "hp": 15210.45,
+                "mp": 856.9
+            }
+        }
+    ],
+    "tickets": [
+        {
+            "s": "206",
+            "r": "35",
+            "q": "3",
+            "p": "580.45",
+            "sectionName": "206",
+            "row": "35",
+            "allInPricePerTicket": "580.45",
+            "localPrices": {
+                "p": 498.39,
+                "faceValue": 1412.43
+            }
+        },
+        {
+            "s": "108",
+            "r": "12",
+            "q": "2",
+            "p": "750.00",
+            "sectionName": "108",
+            "row": "12",
+            "allInPricePerTicket": "750.00",
+            "localPrices": {
+                "p": 645.00,
+                "faceValue": 1100.00
+            }
+        },
+        {
+            "s": "GA",
+            "r": "GA",
+            "q": "4",
+            "p": "320.00",
+            "sectionName": "GA",
+            "row": "GA",
+            "allInPricePerTicket": "320.00",
+            "localPrices": {
+                "p": 274.88,
+                "faceValue": 480.00
+            }
+        }
+    ]
+}
